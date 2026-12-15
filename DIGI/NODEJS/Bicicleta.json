@@ -1,0 +1,55 @@
+{
+  "id": "BC-1001",
+  "nombre": "Estacion01",
+  "Estado": "operativa",
+  "resarva_previa":true,
+  "ultima_actalizacion": "2026-06-26",
+  "ubicacion":
+  {
+    "direccion": "C/Miracruz 10",
+    "cuidad":"Donostia",
+    "zona": "Gros"
+  },
+  "tarifas":
+  {
+    "moneda": "EUR",
+    "precio_desbloqueado": 6,
+    "precio_por_minuto": 0.20
+  },
+  "bicicletas":
+  [
+    {
+      "bicicleta":
+      {
+        "codigo": "BF21",
+        "modelo": "Cxk-565",
+        "tipo": "deportiva"
+      },
+      "estado": "En_uso",
+      "bateria_pct": 98,
+      "precio_hora": 12
+    },
+    {
+      "bicicleta":
+      {
+        "codigo": "BF22",
+        "modelo": "C-5",
+        "tipo": "cargo"
+      },
+      "estado": "Disponible",
+      "bateria_pct": 100,
+      "precio_hora": 8
+    },
+    {
+      "bicicleta":
+      {
+        "codigo": "BF23",
+        "modelo": "Cx-65",
+        "tipo": "urbana"
+      },
+      "estado": "Mantenimineto",
+      "bateria_pct": 9,
+      "precio_hora": 10
+    }
+  ]
+}
